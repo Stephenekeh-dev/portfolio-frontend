@@ -12,6 +12,22 @@ import { MatButtonModule } from '@angular/material/button';
 })
 export class ProjectsComponent implements AfterViewInit {
   projects = [
+
+     {
+      title: 'NFT Marketplace | Escrow program on Solana',
+      image: 'assets/nftmarketplace.png',
+      
+      github: 'https://github.com/Stephenekeh-dev/nft-marketplace',
+      demo: 'https://nft-market-frontend-six.vercel.app'
+    },
+    {
+      title: 'Token Vault | PDA-controlled SPL token custody',
+      image: 'assets/tokenvault.png',
+      
+      github: 'https://github.com/Stephenekeh-dev/token-vault',
+      demo: 'https://token-vault-frontend-one.vercel.app'
+    },
+    
     {
       title: 'End-to-end encryption for secure credit card transaction & fraud detection',
       image: 'assets/largeportfoli.png',
@@ -34,6 +50,7 @@ export class ProjectsComponent implements AfterViewInit {
       github: 'https://github.com/Stephenekeh-dev/secure-auth',
       demo: 'http://44.197.32.193:8080/swagger-ui/index.html'
     }
+    
     
   ];
 
